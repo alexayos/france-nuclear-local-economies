@@ -8,6 +8,6 @@ The broad post-2015 policy shift produced limited average effects, but the Fesse
 
 The project was developed with Tina Doumit, Valerio Caccavale, and Olsë Kajtazi.
 
-🔗 Project summary and figures: [repository link]
+🔗 Project summary and figures: https://github.com/alexayos/france-nuclear-local-economies
 
 #GeospatialAnalysis #CausalInference #EnergyEconomics #NuclearEnergy #RStats #Economics
